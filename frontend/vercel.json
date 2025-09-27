@@ -1,7 +1,7 @@
 {
   "build": {
     "env": {
-      "VITE_API_BASE_URL": "https://your-render-api-name.onrender.com/api"
+      "VITE_API_BASE_URL": "https://recharge-final.onrender.com/api"
     }
   },
   "rewrites": [
