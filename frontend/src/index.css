@@ -1,0 +1,7 @@
+.menu-item { text-decoration: none; }
+.menu-item article { text-align: center; transition: transform 0.2s ease-in-out; }
+.menu-item article:hover { transform: translateY(-5px); background-color: var(--card-sectioning-background-color); }
+.menu-item-icon { margin-bottom: 1rem; color: var(--primary); }
+.modal-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0, 0, 0, 0.7); display: flex; align-items: center; justify-content: center; z-index: 1000; }
+.modal-content { background: var(--card-background-color); padding: 2rem; border-radius: var(--border-radius); max-width: 500px; width: 100%; position: relative; }
+.close-button { position: absolute; top: 10px; right: 15px; background: none; border: none; font-size: 1.5rem; cursor: pointer; padding: 0; }

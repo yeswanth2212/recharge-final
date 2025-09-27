@@ -1,0 +1,10 @@
+{
+  "build": {
+    "env": {
+      "VITE_API_BASE_URL": "https://your-render-api-name.onrender.com/api"
+    }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
